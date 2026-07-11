@@ -1,0 +1,27 @@
+Armstrong Number
+
+
+import java.util.*;
+public class armstrong {
+    public static void main(String[] args) {
+        Scanner sc=new Scanner(System.in);
+        System.out.println("Enter the value of a:");
+        int a=sc.nextInt();
+        int n=a;
+        int arn=0;
+        while(n!=0)
+        {
+            int d=n%10;
+            n=n/10;
+            arn=arn+d*d*d;
+        }
+        if(a==arn)
+        {
+            System.out.println("Armstrong Number "+a);
+        }
+        else {
+            System.out.println("Not Armstrong Number " +a);
+        }
+
+    }
+}
