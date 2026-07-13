@@ -1,0 +1,31 @@
+Automorphic Number
+
+import java.util.*;
+public class automorphic {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        System.out.println("enter a number");
+        int a = sc.nextInt();
+        int b = a * a;
+        int c = a;
+        int dig=0;
+        while (c != 0)
+        {
+            dig++;
+            c=c/10;
+        }
+        int div=1;
+        for(int i=0;i<dig;i++)
+            {
+            div=div*10;
+            }
+        if(b%div==a)
+            {
+            System.out.println("Automorphic number "+a);
+            }
+        else
+            {
+            System.out.println("Non Automorphic number "+a);
+            }
+    }
+}
